@@ -1,0 +1,165 @@
+/* Styles for the music identifier app */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e0f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #00acc1;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#search-input {
+    width: 400px;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #007c91;
+    border-radius: 5px;
+    outline: none;
+}
+
+#search-input:focus {
+    border-color: #00acc1;
+    box-shadow: 0 0 5px rgba(0, 172, 193, 0.3);
+}
+
+#search-button {
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #007c91;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#search-button:hover {
+    background-color: #00acc1;
+}
+
+#status-message {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #555;
+    min-height: 20px;
+}
+
+#results-list {
+    list-style: none;
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: white;
+    margin-bottom: 20px;
+}
+
+.result-item {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+
+.result-item:nth-child(even) {
+    background-color: #f0f0ff;
+}
+
+.result-item:hover {
+    background-color: #e3f2fd;
+}
+
+.result-item.selected {
+    background-color: #bbdefb;
+    border-left: 4px solid #007c91;
+}
+
+.song-info {
+    font-family: 'Consolas', monospace;
+    font-size: 14px;
+}
+
+.source-badge {
+    background-color: #007c91;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+#open-selected-button {
+    display: block;
+    margin: 0 auto;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #007c91;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#open-selected-button:hover {
+    background-color: #00acc1;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .search-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    #search-input {
+        width: 100%;
+        max-width: 400px;
+    }
+    
+    header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .result-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+}
